@@ -60,6 +60,6 @@ describe('git clone helper', () => {
 		await cloneRepo(sourceRepo, dest, 'main');
 		assert.equal(fs.existsSync(path.join(dest, 'README.md')), true);
 		assert.equal(fs.readFileSync(path.join(dest, 'README.md'), 'utf8'), 'fixture\n');
-		assert.equal(fs.existsSync(path.join(dest, '.git')), true);
+		assert.equal(fs.existsSync(path.join(dest, '.git')), false);
 	});
 });
