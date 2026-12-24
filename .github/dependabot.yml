@@ -4,6 +4,7 @@ updates:
     directory: '/'
     schedule:
       interval: weekly
+    open-pull-requests-limit: 0
     groups:
       npm-minor-patch:
         applies-to: version-updates
@@ -19,6 +20,7 @@ updates:
     directory: '/'
     schedule:
       interval: weekly
+    open-pull-requests-limit: 0
     groups:
       github-actions:
         patterns:
